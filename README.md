@@ -31,6 +31,8 @@ git clone https://github.com/mackswendhell/humanizer-pt-br.git ~/.agents/skills/
 
 Depois, reinicie o agente ou a sessão para que a skill seja descoberta.
 
+Se preferir testar antes sem clonar o repositório, dá para [aplicar os 25 padrões a um texto no navegador](https://socialistic.ai/pt-br/skill/humanizer-pt-br-e1b100?utm_source=github&utm_medium=readme&utm_campaign=20261206-non-english-novel-writing&utm_content=hyperlink) colando o trecho ou enviando um arquivo.
+
 ## Como usar
 
 Peça algo como:
